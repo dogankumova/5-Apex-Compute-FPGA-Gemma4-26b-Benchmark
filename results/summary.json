@@ -1,0 +1,188 @@
+{
+ "cards": 5,
+ "expert_weight_threshold": 0.08,
+ "idle": {
+  "windows": 2,
+  "seconds": 90.00017547607422,
+  "tokens": 0,
+  "power_samples": 1768,
+  "power_coverage": 1.0,
+  "watts": {
+   "cards": 76.43828960781177,
+   "SYS_Power": 125.66845419969701,
+   "CPU_Power": 33.53773020304863,
+   "PCIE1_Power": 14.778683260778568,
+   "PCIE2_Power": 15.134060523349458,
+   "PCIE3_Power": 15.961447966621687,
+   "HPWR1_Power": 15.184671383928142,
+   "HPWR2_Power": 15.37942647313392
+  }
+ },
+ "prefill": {
+  "windows": 18,
+  "seconds": 22.357746839523315,
+  "tokens": 573,
+  "power_samples": 265,
+  "power_coverage": 1.0,
+  "watts": {
+   "cards": 112.08632236021357,
+   "SYS_Power": 214.82196330544932,
+   "CPU_Power": 86.23837546546535,
+   "PCIE1_Power": 22.286678256382203,
+   "PCIE2_Power": 22.899633160619118,
+   "PCIE3_Power": 24.49124446780405,
+   "HPWR1_Power": 22.91641101129507,
+   "HPWR2_Power": 19.492355464113135
+  },
+  "tokens_per_s": 25.62870060712329,
+  "ms_per_token": 39.01875539183825,
+  "joules_per_token_cards": 4.3734687949439035,
+  "tokens_per_joule_cards": 0.22865145423149785,
+  "joules_per_token_system": 8.382085639009778,
+  "tokens_per_joule_system": 0.11930204999887539
+ },
+ "decode": {
+  "windows": 18,
+  "seconds": 214.98350143432617,
+  "tokens": 4608,
+  "power_samples": 4092,
+  "power_coverage": 1.0,
+  "watts": {
+   "cards": 113.98898607454889,
+   "SYS_Power": 216.68681285049917,
+   "CPU_Power": 86.1260384576819,
+   "PCIE1_Power": 22.67564279766556,
+   "PCIE2_Power": 23.04866190598513,
+   "PCIE3_Power": 24.724430907086486,
+   "HPWR1_Power": 23.359480277764526,
+   "HPWR2_Power": 20.180770186047184
+  },
+  "tokens_per_s": 21.43420294699994,
+  "ms_per_token": 46.65440569321314,
+  "joules_per_token_cards": 5.318088400880027,
+  "tokens_per_joule_cards": 0.18803749103428252,
+  "joules_per_token_system": 10.10939447509654,
+  "tokens_per_joule_system": 0.09891789290282399,
+  "above_idle_joules_per_token_cards": 1.7519054270218593,
+  "per_answer_tokens_per_s": [
+   21.44,
+   21.49,
+   21.39,
+   21.5,
+   21.36,
+   21.18,
+   21.46,
+   21.53,
+   21.42,
+   21.58,
+   21.46,
+   21.28,
+   21.46,
+   21.52,
+   21.41,
+   21.61,
+   21.46,
+   21.27
+  ]
+ },
+ "per_prompt": [
+  {
+   "prompt": "Explain in detail how a refrigerator works.",
+   "answer_tokens": 256,
+   "tokens_per_s": [
+    21.44,
+    21.46,
+    21.46
+   ]
+  },
+  {
+   "prompt": "Write a Python function that parses a CSV file without using the csv module, and explain each step.",
+   "answer_tokens": 256,
+   "tokens_per_s": [
+    21.49,
+    21.53,
+    21.52
+   ]
+  },
+  {
+   "prompt": "A train covers 240 km in 3 hours. What is its average speed, and how far does it go in 5 hours? Explain step by step.",
+   "answer_tokens": 256,
+   "tokens_per_s": [
+    21.39,
+    21.42,
+    21.41
+   ]
+  },
+  {
+   "prompt": "Write a two-day travel plan for someone visiting Istanbul for the first time.",
+   "answer_tokens": 256,
+   "tokens_per_s": [
+    21.5,
+    21.58,
+    21.61
+   ]
+  },
+  {
+   "prompt": "Compare FPGAs and GPUs for running neural networks. Give advantages and disadvantages of each.",
+   "answer_tokens": 256,
+   "tokens_per_s": [
+    21.36,
+    21.46,
+    21.46
+   ]
+  },
+  {
+   "prompt": "Tell a short story about a lighthouse keeper who finds a message in a bottle.",
+   "answer_tokens": 256,
+   "tokens_per_s": [
+    21.18,
+    21.28,
+    21.27
+   ]
+  }
+ ],
+ "context": [
+  {
+   "from": 0,
+   "to": 255,
+   "ms_per_token": 47.9114375,
+   "tokens_per_s": 20.87184297068941
+  },
+  {
+   "from": 256,
+   "to": 511,
+   "ms_per_token": 50.451125,
+   "tokens_per_s": 19.821163551853402
+  },
+  {
+   "from": 512,
+   "to": 767,
+   "ms_per_token": 51.399875,
+   "tokens_per_s": 19.455300231761264
+  },
+  {
+   "from": 768,
+   "to": 1023,
+   "ms_per_token": 53.23633984375,
+   "tokens_per_s": 18.784161400558812
+  },
+  {
+   "from": 1024,
+   "to": 1279,
+   "ms_per_token": 55.297859375,
+   "tokens_per_s": 18.083882654815696
+  },
+  {
+   "from": 1280,
+   "to": 1535,
+   "ms_per_token": 55.923171875,
+   "tokens_per_s": 17.881675278276585
+  },
+  {
+   "from": 1536,
+   "to": 1791,
+   "ms_per_token": 56.50248828125,
+   "tokens_per_s": 17.698335602891383
+  }
+ ]
+}

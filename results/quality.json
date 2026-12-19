@@ -1,0 +1,5 @@
+{
+ "task": "teacher-forced next-token prediction, top-1 accuracy, 3,597 predictions over three English / source-code texts",
+ "all_8_experts": {"accuracy": 0.5307, "experts_per_layer": 8.0},
+ "threshold_0.08": {"accuracy": 0.5254, "experts_per_layer": 6.458, "same_top1_as_all_8": 0.805}
+}

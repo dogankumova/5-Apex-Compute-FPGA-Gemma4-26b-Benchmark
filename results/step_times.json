@@ -1,0 +1,4 @@
+{
+ "note": "Card 0, tokens 0-255 of a 1,792-token text, per-step timers on (50.0 ms per token in this run)",
+ "ms": [["Attention", 16.4], ["Expert FFN", 12.8], ["LM head", 6.1], ["Dense FFN + expert selection", 4.6], ["Router", 1.6], ["Share exchange, sync, control", 8.5]]
+}
